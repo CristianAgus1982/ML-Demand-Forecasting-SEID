@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Modelos grandes (se regeneran ejecutando los notebooks)
+models/*.pkl
+
+# Entornos virtuales
+.venv/
+env/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Anaconda
+anaconda_projects/

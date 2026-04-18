@@ -1,0 +1,4 @@
+Modelo,MAPE %,Bias uds,Coste total €,Ahorro vs Naive €,Recomendación
+Naive baseline,27.5,-1478,"758,428",— referencia —,Baseline solamente
+Prophet,7.1,85,"97,973","+660,455",★ Producción
+XGBoost,13.1,-476,"314,520","+443,907",Complementario

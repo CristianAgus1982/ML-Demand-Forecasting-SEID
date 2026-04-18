@@ -1,0 +1,361 @@
+date,product,category,units,price_eur,revenue_eur,year,month,quarter
+2020-01-01,Inofolic Alpha,Fertilidad femenina,3064,28.5,87313.65,2020,1,2020Q1
+2020-02-01,Inofolic Alpha,Fertilidad femenina,3772,28.5,107489.48,2020,2,2020Q1
+2020-03-01,Inofolic Alpha,Fertilidad femenina,2636,28.5,75136.63,2020,3,2020Q1
+2020-04-01,Inofolic Alpha,Fertilidad femenina,3005,28.5,85656.48,2020,4,2020Q2
+2020-05-01,Inofolic Alpha,Fertilidad femenina,2576,28.5,73415.86,2020,5,2020Q2
+2020-06-01,Inofolic Alpha,Fertilidad femenina,2838,28.5,80886.76,2020,6,2020Q2
+2020-07-01,Inofolic Alpha,Fertilidad femenina,2624,28.5,74772.82,2020,7,2020Q3
+2020-08-01,Inofolic Alpha,Fertilidad femenina,2117,28.5,60342.41,2020,8,2020Q3
+2020-09-01,Inofolic Alpha,Fertilidad femenina,2826,28.5,80545.45,2020,9,2020Q3
+2020-10-01,Inofolic Alpha,Fertilidad femenina,3494,28.5,99565.47,2020,10,2020Q4
+2020-11-01,Inofolic Alpha,Fertilidad femenina,3232,28.5,92111.29,2020,11,2020Q4
+2020-12-01,Inofolic Alpha,Fertilidad femenina,3458,28.5,98541.25,2020,12,2020Q4
+2021-01-01,Inofolic Alpha,Fertilidad femenina,2825,28.5,80515.45,2021,1,2021Q1
+2021-02-01,Inofolic Alpha,Fertilidad femenina,3530,28.5,100609.35,2021,2,2021Q1
+2021-03-01,Inofolic Alpha,Fertilidad femenina,4897,28.5,139555.9,2021,3,2021Q1
+2021-04-01,Inofolic Alpha,Fertilidad femenina,4525,28.5,128976.74,2021,4,2021Q2
+2021-05-01,Inofolic Alpha,Fertilidad femenina,4303,28.5,122646.9,2021,5,2021Q2
+2021-06-01,Inofolic Alpha,Fertilidad femenina,3163,28.5,90133.78,2021,6,2021Q2
+2021-07-01,Inofolic Alpha,Fertilidad femenina,2902,28.5,82713.01,2021,7,2021Q3
+2021-08-01,Inofolic Alpha,Fertilidad femenina,2897,28.5,82569.85,2021,8,2021Q3
+2021-09-01,Inofolic Alpha,Fertilidad femenina,3334,28.5,95015.91,2021,9,2021Q3
+2021-10-01,Inofolic Alpha,Fertilidad femenina,4220,28.5,120275.3,2021,10,2021Q4
+2021-11-01,Inofolic Alpha,Fertilidad femenina,3750,28.5,106866.48,2021,11,2021Q4
+2021-12-01,Inofolic Alpha,Fertilidad femenina,3689,28.5,105147.36,2021,12,2021Q4
+2022-01-01,Inofolic Alpha,Fertilidad femenina,3248,28.5,92560.24,2022,1,2022Q1
+2022-02-01,Inofolic Alpha,Fertilidad femenina,5118,28.5,145859.9,2022,2,2022Q1
+2022-03-01,Inofolic Alpha,Fertilidad femenina,4903,28.5,139748.11,2022,3,2022Q1
+2022-04-01,Inofolic Alpha,Fertilidad femenina,4725,28.5,134663.01,2022,4,2022Q2
+2022-05-01,Inofolic Alpha,Fertilidad femenina,5109,28.5,145616.94,2022,5,2022Q2
+2022-06-01,Inofolic Alpha,Fertilidad femenina,3607,28.5,102808.4,2022,6,2022Q2
+2022-07-01,Inofolic Alpha,Fertilidad femenina,3455,28.5,98475.14,2022,7,2022Q3
+2022-08-01,Inofolic Alpha,Fertilidad femenina,2712,28.5,77294.19,2022,8,2022Q3
+2022-09-01,Inofolic Alpha,Fertilidad femenina,3676,28.5,104756.31,2022,9,2022Q3
+2022-10-01,Inofolic Alpha,Fertilidad femenina,4661,28.5,132837.31,2022,10,2022Q4
+2022-11-01,Inofolic Alpha,Fertilidad femenina,4672,28.5,133159.93,2022,11,2022Q4
+2022-12-01,Inofolic Alpha,Fertilidad femenina,4289,28.5,122231.89,2022,12,2022Q4
+2023-01-01,Inofolic Alpha,Fertilidad femenina,3786,28.5,107902.4,2023,1,2023Q1
+2023-02-01,Inofolic Alpha,Fertilidad femenina,4872,28.5,138852.47,2023,2,2023Q1
+2023-03-01,Inofolic Alpha,Fertilidad femenina,4848,28.5,138153.85,2023,3,2023Q1
+2023-04-01,Inofolic Alpha,Fertilidad femenina,5448,28.5,155276.04,2023,4,2023Q2
+2023-05-01,Inofolic Alpha,Fertilidad femenina,5171,28.5,147382.59,2023,5,2023Q2
+2023-06-01,Inofolic Alpha,Fertilidad femenina,4856,28.5,138400.46,2023,6,2023Q2
+2023-07-01,Inofolic Alpha,Fertilidad femenina,3911,28.5,111461.6,2023,7,2023Q3
+2023-08-01,Inofolic Alpha,Fertilidad femenina,3094,28.5,88184.45,2023,8,2023Q3
+2023-09-01,Inofolic Alpha,Fertilidad femenina,4726,28.5,134679.31,2023,9,2023Q3
+2023-10-01,Inofolic Alpha,Fertilidad femenina,4981,28.5,141958.75,2023,10,2023Q4
+2023-11-01,Inofolic Alpha,Fertilidad femenina,4673,28.5,133193.94,2023,11,2023Q4
+2023-12-01,Inofolic Alpha,Fertilidad femenina,4970,28.5,141656.74,2023,12,2023Q4
+2024-01-01,Inofolic Alpha,Fertilidad femenina,4633,28.5,132040.06,2024,1,2024Q1
+2024-02-01,Inofolic Alpha,Fertilidad femenina,6008,28.5,171225.53,2024,2,2024Q1
+2024-03-01,Inofolic Alpha,Fertilidad femenina,5744,28.5,163707.61,2024,3,2024Q1
+2024-04-01,Inofolic Alpha,Fertilidad femenina,6315,28.5,179971.28,2024,4,2024Q2
+2024-05-01,Inofolic Alpha,Fertilidad femenina,6173,28.5,175926.06,2024,5,2024Q2
+2024-06-01,Inofolic Alpha,Fertilidad femenina,5406,28.5,154075.78,2024,6,2024Q2
+2024-07-01,Inofolic Alpha,Fertilidad femenina,4100,28.5,116839.64,2024,7,2024Q3
+2024-08-01,Inofolic Alpha,Fertilidad femenina,3975,28.5,113276.51,2024,8,2024Q3
+2024-09-01,Inofolic Alpha,Fertilidad femenina,4702,28.5,134015.79,2024,9,2024Q3
+2024-10-01,Inofolic Alpha,Fertilidad femenina,5205,28.5,148348.77,2024,10,2024Q4
+2024-11-01,Inofolic Alpha,Fertilidad femenina,5894,28.5,167970.26,2024,11,2024Q4
+2024-12-01,Inofolic Alpha,Fertilidad femenina,5883,28.5,167665.01,2024,12,2024Q4
+2020-01-01,Ovusitol D,Fertilidad femenina,1909,22.9,43714.71,2020,1,2020Q1
+2020-02-01,Ovusitol D,Fertilidad femenina,2742,22.9,62790.26,2020,2,2020Q1
+2020-03-01,Ovusitol D,Fertilidad femenina,2164,22.9,49566.06,2020,3,2020Q1
+2020-04-01,Ovusitol D,Fertilidad femenina,2177,22.9,49850.14,2020,4,2020Q2
+2020-05-01,Ovusitol D,Fertilidad femenina,2196,22.9,50282.17,2020,5,2020Q2
+2020-06-01,Ovusitol D,Fertilidad femenina,2598,22.9,59500.47,2020,6,2020Q2
+2020-07-01,Ovusitol D,Fertilidad femenina,2025,22.9,46363.6,2020,7,2020Q3
+2020-08-01,Ovusitol D,Fertilidad femenina,2080,22.9,47632.7,2020,8,2020Q3
+2020-09-01,Ovusitol D,Fertilidad femenina,1909,22.9,43709.86,2020,9,2020Q3
+2020-10-01,Ovusitol D,Fertilidad femenina,2865,22.9,65608.81,2020,10,2020Q4
+2020-11-01,Ovusitol D,Fertilidad femenina,2467,22.9,56490.18,2020,11,2020Q4
+2020-12-01,Ovusitol D,Fertilidad femenina,2282,22.9,52249.48,2020,12,2020Q4
+2021-01-01,Ovusitol D,Fertilidad femenina,2108,22.9,48276.93,2021,1,2021Q1
+2021-02-01,Ovusitol D,Fertilidad femenina,2327,22.9,53281.27,2021,2,2021Q1
+2021-03-01,Ovusitol D,Fertilidad femenina,3129,22.9,71646.04,2021,3,2021Q1
+2021-04-01,Ovusitol D,Fertilidad femenina,3574,22.9,81847.73,2021,4,2021Q2
+2021-05-01,Ovusitol D,Fertilidad femenina,3613,22.9,82729.75,2021,5,2021Q2
+2021-06-01,Ovusitol D,Fertilidad femenina,2599,22.9,59521.94,2021,6,2021Q2
+2021-07-01,Ovusitol D,Fertilidad femenina,2171,22.9,49723.98,2021,7,2021Q3
+2021-08-01,Ovusitol D,Fertilidad femenina,1980,22.9,45349.68,2021,8,2021Q3
+2021-09-01,Ovusitol D,Fertilidad femenina,2825,22.9,64690.65,2021,9,2021Q3
+2021-10-01,Ovusitol D,Fertilidad femenina,3007,22.9,68866.3,2021,10,2021Q4
+2021-11-01,Ovusitol D,Fertilidad femenina,2557,22.9,58556.95,2021,11,2021Q4
+2021-12-01,Ovusitol D,Fertilidad femenina,2653,22.9,60743.48,2021,12,2021Q4
+2022-01-01,Ovusitol D,Fertilidad femenina,2299,22.9,52644.07,2022,1,2022Q1
+2022-02-01,Ovusitol D,Fertilidad femenina,3249,22.9,74408.37,2022,2,2022Q1
+2022-03-01,Ovusitol D,Fertilidad femenina,3276,22.9,75026.58,2022,3,2022Q1
+2022-04-01,Ovusitol D,Fertilidad femenina,3688,22.9,84462.45,2022,4,2022Q2
+2022-05-01,Ovusitol D,Fertilidad femenina,3411,22.9,78111.5,2022,5,2022Q2
+2022-06-01,Ovusitol D,Fertilidad femenina,2610,22.9,59760.59,2022,6,2022Q2
+2022-07-01,Ovusitol D,Fertilidad femenina,2590,22.9,59319.87,2022,7,2022Q3
+2022-08-01,Ovusitol D,Fertilidad femenina,2296,22.9,52573.84,2022,8,2022Q3
+2022-09-01,Ovusitol D,Fertilidad femenina,2870,22.9,65728.23,2022,9,2022Q3
+2022-10-01,Ovusitol D,Fertilidad femenina,3134,22.9,71768.03,2022,10,2022Q4
+2022-11-01,Ovusitol D,Fertilidad femenina,2581,22.9,59104.87,2022,11,2022Q4
+2022-12-01,Ovusitol D,Fertilidad femenina,2684,22.9,61458.73,2022,12,2022Q4
+2023-01-01,Ovusitol D,Fertilidad femenina,2418,22.9,55378.71,2023,1,2023Q1
+2023-02-01,Ovusitol D,Fertilidad femenina,3076,22.9,70441.03,2023,2,2023Q1
+2023-03-01,Ovusitol D,Fertilidad femenina,3735,22.9,85527.37,2023,3,2023Q1
+2023-04-01,Ovusitol D,Fertilidad femenina,4262,22.9,97598.3,2023,4,2023Q2
+2023-05-01,Ovusitol D,Fertilidad femenina,4418,22.9,101162.28,2023,5,2023Q2
+2023-06-01,Ovusitol D,Fertilidad femenina,3267,22.9,74807.32,2023,6,2023Q2
+2023-07-01,Ovusitol D,Fertilidad femenina,2815,22.9,64463.77,2023,7,2023Q3
+2023-08-01,Ovusitol D,Fertilidad femenina,2437,22.9,55798.86,2023,8,2023Q3
+2023-09-01,Ovusitol D,Fertilidad femenina,2647,22.9,60621.53,2023,9,2023Q3
+2023-10-01,Ovusitol D,Fertilidad femenina,3474,22.9,79554.22,2023,10,2023Q4
+2023-11-01,Ovusitol D,Fertilidad femenina,3188,22.9,73000.55,2023,11,2023Q4
+2023-12-01,Ovusitol D,Fertilidad femenina,3624,22.9,82983.56,2023,12,2023Q4
+2024-01-01,Ovusitol D,Fertilidad femenina,2669,22.9,61109.32,2024,1,2024Q1
+2024-02-01,Ovusitol D,Fertilidad femenina,3669,22.9,84025.93,2024,2,2024Q1
+2024-03-01,Ovusitol D,Fertilidad femenina,4113,22.9,94181.16,2024,3,2024Q1
+2024-04-01,Ovusitol D,Fertilidad femenina,4079,22.9,93416.43,2024,4,2024Q2
+2024-05-01,Ovusitol D,Fertilidad femenina,4566,22.9,104569.18,2024,5,2024Q2
+2024-06-01,Ovusitol D,Fertilidad femenina,3723,22.9,85254.3,2024,6,2024Q2
+2024-07-01,Ovusitol D,Fertilidad femenina,3197,22.9,73203.79,2024,7,2024Q3
+2024-08-01,Ovusitol D,Fertilidad femenina,2477,22.9,56733.88,2024,8,2024Q3
+2024-09-01,Ovusitol D,Fertilidad femenina,3791,22.9,86819.92,2024,9,2024Q3
+2024-10-01,Ovusitol D,Fertilidad femenina,3369,22.9,77152.93,2024,10,2024Q4
+2024-11-01,Ovusitol D,Fertilidad femenina,3620,22.9,82906.85,2024,11,2024Q4
+2024-12-01,Ovusitol D,Fertilidad femenina,3878,22.9,88803.09,2024,12,2024Q4
+2020-01-01,Normoflorina L,Flora vaginal,1740,14.2,24711.28,2020,1,2020Q1
+2020-02-01,Normoflorina L,Flora vaginal,1640,14.2,23294.77,2020,2,2020Q1
+2020-03-01,Normoflorina L,Flora vaginal,1557,14.2,22112.91,2020,3,2020Q1
+2020-04-01,Normoflorina L,Flora vaginal,1564,14.2,22214.73,2020,4,2020Q2
+2020-05-01,Normoflorina L,Flora vaginal,1366,14.2,19404.07,2020,5,2020Q2
+2020-06-01,Normoflorina L,Flora vaginal,1606,14.2,22809.92,2020,6,2020Q2
+2020-07-01,Normoflorina L,Flora vaginal,1405,14.2,19955.65,2020,7,2020Q3
+2020-08-01,Normoflorina L,Flora vaginal,1622,14.2,23037.16,2020,8,2020Q3
+2020-09-01,Normoflorina L,Flora vaginal,1820,14.2,25848.83,2020,9,2020Q3
+2020-10-01,Normoflorina L,Flora vaginal,2325,14.2,33013.93,2020,10,2020Q4
+2020-11-01,Normoflorina L,Flora vaginal,1948,14.2,27665.52,2020,11,2020Q4
+2020-12-01,Normoflorina L,Flora vaginal,1942,14.2,27581.06,2020,12,2020Q4
+2021-01-01,Normoflorina L,Flora vaginal,2134,14.2,30299.73,2021,1,2021Q1
+2021-02-01,Normoflorina L,Flora vaginal,1642,14.2,23317.38,2021,2,2021Q1
+2021-03-01,Normoflorina L,Flora vaginal,1962,14.2,27855.83,2021,3,2021Q1
+2021-04-01,Normoflorina L,Flora vaginal,2245,14.2,31884.26,2021,4,2021Q2
+2021-05-01,Normoflorina L,Flora vaginal,1695,14.2,24072.45,2021,5,2021Q2
+2021-06-01,Normoflorina L,Flora vaginal,1785,14.2,25352.53,2021,6,2021Q2
+2021-07-01,Normoflorina L,Flora vaginal,1704,14.2,24203.34,2021,7,2021Q3
+2021-08-01,Normoflorina L,Flora vaginal,1783,14.2,25316.0,2021,8,2021Q3
+2021-09-01,Normoflorina L,Flora vaginal,1877,14.2,26648.49,2021,9,2021Q3
+2021-10-01,Normoflorina L,Flora vaginal,1961,14.2,27845.36,2021,10,2021Q4
+2021-11-01,Normoflorina L,Flora vaginal,2295,14.2,32592.18,2021,11,2021Q4
+2021-12-01,Normoflorina L,Flora vaginal,2164,14.2,30722.09,2021,12,2021Q4
+2022-01-01,Normoflorina L,Flora vaginal,2166,14.2,30759.47,2022,1,2022Q1
+2022-02-01,Normoflorina L,Flora vaginal,1984,14.2,28175.92,2022,2,2022Q1
+2022-03-01,Normoflorina L,Flora vaginal,1931,14.2,27421.85,2022,3,2022Q1
+2022-04-01,Normoflorina L,Flora vaginal,2195,14.2,31166.18,2022,4,2022Q2
+2022-05-01,Normoflorina L,Flora vaginal,2110,14.2,29969.03,2022,5,2022Q2
+2022-06-01,Normoflorina L,Flora vaginal,1758,14.2,24969.09,2022,6,2022Q2
+2022-07-01,Normoflorina L,Flora vaginal,2034,14.2,28884.41,2022,7,2022Q3
+2022-08-01,Normoflorina L,Flora vaginal,1846,14.2,26212.69,2022,8,2022Q3
+2022-09-01,Normoflorina L,Flora vaginal,1997,14.2,28361.88,2022,9,2022Q3
+2022-10-01,Normoflorina L,Flora vaginal,2446,14.2,34735.76,2022,10,2022Q4
+2022-11-01,Normoflorina L,Flora vaginal,2153,14.2,30577.11,2022,11,2022Q4
+2022-12-01,Normoflorina L,Flora vaginal,2381,14.2,33812.6,2022,12,2022Q4
+2023-01-01,Normoflorina L,Flora vaginal,2460,14.2,34927.2,2023,1,2023Q1
+2023-02-01,Normoflorina L,Flora vaginal,1912,14.2,27153.03,2023,2,2023Q1
+2023-03-01,Normoflorina L,Flora vaginal,2332,14.2,33108.54,2023,3,2023Q1
+2023-04-01,Normoflorina L,Flora vaginal,2359,14.2,33504.56,2023,4,2023Q2
+2023-05-01,Normoflorina L,Flora vaginal,2330,14.2,33080.73,2023,5,2023Q2
+2023-06-01,Normoflorina L,Flora vaginal,2277,14.2,32331.12,2023,6,2023Q2
+2023-07-01,Normoflorina L,Flora vaginal,1839,14.2,26118.0,2023,7,2023Q3
+2023-08-01,Normoflorina L,Flora vaginal,1772,14.2,25156.42,2023,8,2023Q3
+2023-09-01,Normoflorina L,Flora vaginal,2174,14.2,30865.88,2023,9,2023Q3
+2023-10-01,Normoflorina L,Flora vaginal,2303,14.2,32699.35,2023,10,2023Q4
+2023-11-01,Normoflorina L,Flora vaginal,2460,14.2,34935.93,2023,11,2023Q4
+2023-12-01,Normoflorina L,Flora vaginal,2439,14.2,34638.47,2023,12,2023Q4
+2024-01-01,Normoflorina L,Flora vaginal,2439,14.2,34632.35,2024,1,2024Q1
+2024-02-01,Normoflorina L,Flora vaginal,2313,14.2,32843.17,2024,2,2024Q1
+2024-03-01,Normoflorina L,Flora vaginal,2297,14.2,32617.71,2024,3,2024Q1
+2024-04-01,Normoflorina L,Flora vaginal,2703,14.2,38377.29,2024,4,2024Q2
+2024-05-01,Normoflorina L,Flora vaginal,2268,14.2,32205.18,2024,5,2024Q2
+2024-06-01,Normoflorina L,Flora vaginal,2551,14.2,36231.01,2024,6,2024Q2
+2024-07-01,Normoflorina L,Flora vaginal,2088,14.2,29652.93,2024,7,2024Q3
+2024-08-01,Normoflorina L,Flora vaginal,1861,14.2,26431.02,2024,8,2024Q3
+2024-09-01,Normoflorina L,Flora vaginal,2268,14.2,32206.72,2024,9,2024Q3
+2024-10-01,Normoflorina L,Flora vaginal,2712,14.2,38512.68,2024,10,2024Q4
+2024-11-01,Normoflorina L,Flora vaginal,2577,14.2,36595.79,2024,11,2024Q4
+2024-12-01,Normoflorina L,Flora vaginal,2661,14.2,37782.87,2024,12,2024Q4
+2020-01-01,Androstenol Forte,Fertilidad masculina,1027,31.0,31851.89,2020,1,2020Q1
+2020-02-01,Androstenol Forte,Fertilidad masculina,1100,31.0,34093.01,2020,2,2020Q1
+2020-03-01,Androstenol Forte,Fertilidad masculina,776,31.0,24048.54,2020,3,2020Q1
+2020-04-01,Androstenol Forte,Fertilidad masculina,802,31.0,24870.62,2020,4,2020Q2
+2020-05-01,Androstenol Forte,Fertilidad masculina,848,31.0,26300.16,2020,5,2020Q2
+2020-06-01,Androstenol Forte,Fertilidad masculina,1168,31.0,36203.8,2020,6,2020Q2
+2020-07-01,Androstenol Forte,Fertilidad masculina,986,31.0,30567.59,2020,7,2020Q3
+2020-08-01,Androstenol Forte,Fertilidad masculina,802,31.0,24868.72,2020,8,2020Q3
+2020-09-01,Androstenol Forte,Fertilidad masculina,1108,31.0,34359.18,2020,9,2020Q3
+2020-10-01,Androstenol Forte,Fertilidad masculina,1253,31.0,38829.93,2020,10,2020Q4
+2020-11-01,Androstenol Forte,Fertilidad masculina,1027,31.0,31850.51,2020,11,2020Q4
+2020-12-01,Androstenol Forte,Fertilidad masculina,1126,31.0,34891.65,2020,12,2020Q4
+2021-01-01,Androstenol Forte,Fertilidad masculina,1064,31.0,32991.22,2021,1,2021Q1
+2021-02-01,Androstenol Forte,Fertilidad masculina,1075,31.0,33338.15,2021,2,2021Q1
+2021-03-01,Androstenol Forte,Fertilidad masculina,1347,31.0,41752.68,2021,3,2021Q1
+2021-04-01,Androstenol Forte,Fertilidad masculina,1501,31.0,46529.09,2021,4,2021Q2
+2021-05-01,Androstenol Forte,Fertilidad masculina,1504,31.0,46635.64,2021,5,2021Q2
+2021-06-01,Androstenol Forte,Fertilidad masculina,1378,31.0,42728.91,2021,6,2021Q2
+2021-07-01,Androstenol Forte,Fertilidad masculina,975,31.0,30224.45,2021,7,2021Q3
+2021-08-01,Androstenol Forte,Fertilidad masculina,906,31.0,28086.54,2021,8,2021Q3
+2021-09-01,Androstenol Forte,Fertilidad masculina,1218,31.0,37756.03,2021,9,2021Q3
+2021-10-01,Androstenol Forte,Fertilidad masculina,1354,31.0,41962.27,2021,10,2021Q4
+2021-11-01,Androstenol Forte,Fertilidad masculina,1232,31.0,38184.23,2021,11,2021Q4
+2021-12-01,Androstenol Forte,Fertilidad masculina,1556,31.0,48247.76,2021,12,2021Q4
+2022-01-01,Androstenol Forte,Fertilidad masculina,1185,31.0,36741.73,2022,1,2022Q1
+2022-02-01,Androstenol Forte,Fertilidad masculina,1382,31.0,42828.59,2022,2,2022Q1
+2022-03-01,Androstenol Forte,Fertilidad masculina,1508,31.0,46746.96,2022,3,2022Q1
+2022-04-01,Androstenol Forte,Fertilidad masculina,1617,31.0,50131.51,2022,4,2022Q2
+2022-05-01,Androstenol Forte,Fertilidad masculina,1444,31.0,44763.11,2022,5,2022Q2
+2022-06-01,Androstenol Forte,Fertilidad masculina,1443,31.0,44725.4,2022,6,2022Q2
+2022-07-01,Androstenol Forte,Fertilidad masculina,1100,31.0,34098.85,2022,7,2022Q3
+2022-08-01,Androstenol Forte,Fertilidad masculina,1028,31.0,31874.66,2022,8,2022Q3
+2022-09-01,Androstenol Forte,Fertilidad masculina,1203,31.0,37293.69,2022,9,2022Q3
+2022-10-01,Androstenol Forte,Fertilidad masculina,1400,31.0,43409.46,2022,10,2022Q4
+2022-11-01,Androstenol Forte,Fertilidad masculina,1500,31.0,46506.5,2022,11,2022Q4
+2022-12-01,Androstenol Forte,Fertilidad masculina,1083,31.0,33567.24,2022,12,2022Q4
+2023-01-01,Androstenol Forte,Fertilidad masculina,1279,31.0,39660.65,2023,1,2023Q1
+2023-02-01,Androstenol Forte,Fertilidad masculina,1180,31.0,36590.13,2023,2,2023Q1
+2023-03-01,Androstenol Forte,Fertilidad masculina,1443,31.0,44717.92,2023,3,2023Q1
+2023-04-01,Androstenol Forte,Fertilidad masculina,1788,31.0,55425.4,2023,4,2023Q2
+2023-05-01,Androstenol Forte,Fertilidad masculina,1593,31.0,49388.49,2023,5,2023Q2
+2023-06-01,Androstenol Forte,Fertilidad masculina,1330,31.0,41226.84,2023,6,2023Q2
+2023-07-01,Androstenol Forte,Fertilidad masculina,1183,31.0,36664.73,2023,7,2023Q3
+2023-08-01,Androstenol Forte,Fertilidad masculina,1182,31.0,36654.59,2023,8,2023Q3
+2023-09-01,Androstenol Forte,Fertilidad masculina,1261,31.0,39090.52,2023,9,2023Q3
+2023-10-01,Androstenol Forte,Fertilidad masculina,1514,31.0,46944.96,2023,10,2023Q4
+2023-11-01,Androstenol Forte,Fertilidad masculina,1359,31.0,42140.17,2023,11,2023Q4
+2023-12-01,Androstenol Forte,Fertilidad masculina,1291,31.0,40023.41,2023,12,2023Q4
+2024-01-01,Androstenol Forte,Fertilidad masculina,1520,31.0,47128.11,2024,1,2024Q1
+2024-02-01,Androstenol Forte,Fertilidad masculina,1524,31.0,47230.49,2024,2,2024Q1
+2024-03-01,Androstenol Forte,Fertilidad masculina,1344,31.0,41669.43,2024,3,2024Q1
+2024-04-01,Androstenol Forte,Fertilidad masculina,1786,31.0,55366.48,2024,4,2024Q2
+2024-05-01,Androstenol Forte,Fertilidad masculina,1606,31.0,49791.83,2024,5,2024Q2
+2024-06-01,Androstenol Forte,Fertilidad masculina,1663,31.0,51567.07,2024,6,2024Q2
+2024-07-01,Androstenol Forte,Fertilidad masculina,1257,31.0,38974.21,2024,7,2024Q3
+2024-08-01,Androstenol Forte,Fertilidad masculina,1189,31.0,36856.6,2024,8,2024Q3
+2024-09-01,Androstenol Forte,Fertilidad masculina,1491,31.0,46217.05,2024,9,2024Q3
+2024-10-01,Androstenol Forte,Fertilidad masculina,1703,31.0,52795.89,2024,10,2024Q4
+2024-11-01,Androstenol Forte,Fertilidad masculina,1310,31.0,40612.21,2024,11,2024Q4
+2024-12-01,Androstenol Forte,Fertilidad masculina,1418,31.0,43971.18,2024,12,2024Q4
+2020-01-01,Esterifam,Menopausia,2121,18.75,39772.87,2020,1,2020Q1
+2020-02-01,Esterifam,Menopausia,1997,18.75,37439.18,2020,2,2020Q1
+2020-03-01,Esterifam,Menopausia,2171,18.75,40707.79,2020,3,2020Q1
+2020-04-01,Esterifam,Menopausia,1970,18.75,36946.12,2020,4,2020Q2
+2020-05-01,Esterifam,Menopausia,1636,18.75,30668.08,2020,5,2020Q2
+2020-06-01,Esterifam,Menopausia,2011,18.75,37699.73,2020,6,2020Q2
+2020-07-01,Esterifam,Menopausia,2094,18.75,39260.73,2020,7,2020Q3
+2020-08-01,Esterifam,Menopausia,1961,18.75,36762.77,2020,8,2020Q3
+2020-09-01,Esterifam,Menopausia,1894,18.75,35505.32,2020,9,2020Q3
+2020-10-01,Esterifam,Menopausia,2183,18.75,40928.55,2020,10,2020Q4
+2020-11-01,Esterifam,Menopausia,2748,18.75,51527.53,2020,11,2020Q4
+2020-12-01,Esterifam,Menopausia,2464,18.75,46206.74,2020,12,2020Q4
+2021-01-01,Esterifam,Menopausia,2375,18.75,44524.15,2021,1,2021Q1
+2021-02-01,Esterifam,Menopausia,2327,18.75,43630.07,2021,2,2021Q1
+2021-03-01,Esterifam,Menopausia,2035,18.75,38162.02,2021,3,2021Q1
+2021-04-01,Esterifam,Menopausia,2195,18.75,41156.57,2021,4,2021Q2
+2021-05-01,Esterifam,Menopausia,1557,18.75,29194.22,2021,5,2021Q2
+2021-06-01,Esterifam,Menopausia,1834,18.75,34392.16,2021,6,2021Q2
+2021-07-01,Esterifam,Menopausia,1855,18.75,34779.59,2021,7,2021Q3
+2021-08-01,Esterifam,Menopausia,1710,18.75,32058.04,2021,8,2021Q3
+2021-09-01,Esterifam,Menopausia,2535,18.75,47524.3,2021,9,2021Q3
+2021-10-01,Esterifam,Menopausia,2091,18.75,39214.82,2021,10,2021Q4
+2021-11-01,Esterifam,Menopausia,2504,18.75,46944.19,2021,11,2021Q4
+2021-12-01,Esterifam,Menopausia,2745,18.75,51471.62,2021,12,2021Q4
+2022-01-01,Esterifam,Menopausia,2660,18.75,49873.4,2022,1,2022Q1
+2022-02-01,Esterifam,Menopausia,2017,18.75,37819.37,2022,2,2022Q1
+2022-03-01,Esterifam,Menopausia,2499,18.75,46856.24,2022,3,2022Q1
+2022-04-01,Esterifam,Menopausia,2296,18.75,43042.84,2022,4,2022Q2
+2022-05-01,Esterifam,Menopausia,2015,18.75,37772.37,2022,5,2022Q2
+2022-06-01,Esterifam,Menopausia,2155,18.75,40401.03,2022,6,2022Q2
+2022-07-01,Esterifam,Menopausia,2000,18.75,37504.59,2022,7,2022Q3
+2022-08-01,Esterifam,Menopausia,1880,18.75,35259.11,2022,8,2022Q3
+2022-09-01,Esterifam,Menopausia,2345,18.75,43960.36,2022,9,2022Q3
+2022-10-01,Esterifam,Menopausia,2380,18.75,44632.76,2022,10,2022Q4
+2022-11-01,Esterifam,Menopausia,2723,18.75,51062.93,2022,11,2022Q4
+2022-12-01,Esterifam,Menopausia,2975,18.75,55782.58,2022,12,2022Q4
+2023-01-01,Esterifam,Menopausia,2795,18.75,52406.85,2023,1,2023Q1
+2023-02-01,Esterifam,Menopausia,2135,18.75,40036.18,2023,2,2023Q1
+2023-03-01,Esterifam,Menopausia,2783,18.75,52189.58,2023,3,2023Q1
+2023-04-01,Esterifam,Menopausia,2013,18.75,37742.91,2023,4,2023Q2
+2023-05-01,Esterifam,Menopausia,2246,18.75,42113.0,2023,5,2023Q2
+2023-06-01,Esterifam,Menopausia,2263,18.75,42426.2,2023,6,2023Q2
+2023-07-01,Esterifam,Menopausia,2094,18.75,39256.42,2023,7,2023Q3
+2023-08-01,Esterifam,Menopausia,1952,18.75,36600.19,2023,8,2023Q3
+2023-09-01,Esterifam,Menopausia,2384,18.75,44707.91,2023,9,2023Q3
+2023-10-01,Esterifam,Menopausia,2454,18.75,46005.46,2023,10,2023Q4
+2023-11-01,Esterifam,Menopausia,2674,18.75,50146.17,2023,11,2023Q4
+2023-12-01,Esterifam,Menopausia,3138,18.75,58840.19,2023,12,2023Q4
+2024-01-01,Esterifam,Menopausia,2653,18.75,49747.74,2024,1,2024Q1
+2024-02-01,Esterifam,Menopausia,2328,18.75,43652.21,2024,2,2024Q1
+2024-03-01,Esterifam,Menopausia,2651,18.75,49702.09,2024,3,2024Q1
+2024-04-01,Esterifam,Menopausia,2542,18.75,47660.63,2024,4,2024Q2
+2024-05-01,Esterifam,Menopausia,2518,18.75,47218.99,2024,5,2024Q2
+2024-06-01,Esterifam,Menopausia,2361,18.75,44262.52,2024,6,2024Q2
+2024-07-01,Esterifam,Menopausia,1988,18.75,37281.02,2024,7,2024Q3
+2024-08-01,Esterifam,Menopausia,2041,18.75,38264.56,2024,8,2024Q3
+2024-09-01,Esterifam,Menopausia,2673,18.75,50110.26,2024,9,2024Q3
+2024-10-01,Esterifam,Menopausia,2786,18.75,52242.41,2024,10,2024Q4
+2024-11-01,Esterifam,Menopausia,2914,18.75,54641.1,2024,11,2024Q4
+2024-12-01,Esterifam,Menopausia,3085,18.75,57837.09,2024,12,2024Q4
+2020-01-01,Ovocleanse,Fertilidad femenina,794,24.5,19443.04,2020,1,2020Q1
+2020-02-01,Ovocleanse,Fertilidad femenina,911,24.5,22315.18,2020,2,2020Q1
+2020-03-01,Ovocleanse,Fertilidad femenina,865,24.5,21201.73,2020,3,2020Q1
+2020-04-01,Ovocleanse,Fertilidad femenina,894,24.5,21903.09,2020,4,2020Q2
+2020-05-01,Ovocleanse,Fertilidad femenina,869,24.5,21280.55,2020,5,2020Q2
+2020-06-01,Ovocleanse,Fertilidad femenina,973,24.5,23837.49,2020,6,2020Q2
+2020-07-01,Ovocleanse,Fertilidad femenina,838,24.5,20533.54,2020,7,2020Q3
+2020-08-01,Ovocleanse,Fertilidad femenina,764,24.5,18711.82,2020,8,2020Q3
+2020-09-01,Ovocleanse,Fertilidad femenina,1037,24.5,25394.45,2020,9,2020Q3
+2020-10-01,Ovocleanse,Fertilidad femenina,1051,24.5,25754.34,2020,10,2020Q4
+2020-11-01,Ovocleanse,Fertilidad femenina,1013,24.5,24818.95,2020,11,2020Q4
+2020-12-01,Ovocleanse,Fertilidad femenina,848,24.5,20775.5,2020,12,2020Q4
+2021-01-01,Ovocleanse,Fertilidad femenina,849,24.5,20812.08,2021,1,2021Q1
+2021-02-01,Ovocleanse,Fertilidad femenina,1088,24.5,26656.83,2021,2,2021Q1
+2021-03-01,Ovocleanse,Fertilidad femenina,1281,24.5,31387.81,2021,3,2021Q1
+2021-04-01,Ovocleanse,Fertilidad femenina,1460,24.5,35762.26,2021,4,2021Q2
+2021-05-01,Ovocleanse,Fertilidad femenina,1267,24.5,31034.74,2021,5,2021Q2
+2021-06-01,Ovocleanse,Fertilidad femenina,1281,24.5,31377.15,2021,6,2021Q2
+2021-07-01,Ovocleanse,Fertilidad femenina,867,24.5,21253.71,2021,7,2021Q3
+2021-08-01,Ovocleanse,Fertilidad femenina,760,24.5,18629.34,2021,8,2021Q3
+2021-09-01,Ovocleanse,Fertilidad femenina,1179,24.5,28891.89,2021,9,2021Q3
+2021-10-01,Ovocleanse,Fertilidad femenina,1283,24.5,31440.43,2021,10,2021Q4
+2021-11-01,Ovocleanse,Fertilidad femenina,1160,24.5,28416.58,2021,11,2021Q4
+2021-12-01,Ovocleanse,Fertilidad femenina,1050,24.5,25731.5,2021,12,2021Q4
+2022-01-01,Ovocleanse,Fertilidad femenina,951,24.5,23306.04,2022,1,2022Q1
+2022-02-01,Ovocleanse,Fertilidad femenina,1174,24.5,28754.28,2022,2,2022Q1
+2022-03-01,Ovocleanse,Fertilidad femenina,1471,24.5,36035.25,2022,3,2022Q1
+2022-04-01,Ovocleanse,Fertilidad femenina,1516,24.5,37130.76,2022,4,2022Q2
+2022-05-01,Ovocleanse,Fertilidad femenina,1680,24.5,41168.92,2022,5,2022Q2
+2022-06-01,Ovocleanse,Fertilidad femenina,1247,24.5,30546.08,2022,6,2022Q2
+2022-07-01,Ovocleanse,Fertilidad femenina,1013,24.5,24825.64,2022,7,2022Q3
+2022-08-01,Ovocleanse,Fertilidad femenina,944,24.5,23118.54,2022,8,2022Q3
+2022-09-01,Ovocleanse,Fertilidad femenina,1282,24.5,31412.89,2022,9,2022Q3
+2022-10-01,Ovocleanse,Fertilidad femenina,1325,24.5,32469.51,2022,10,2022Q4
+2022-11-01,Ovocleanse,Fertilidad femenina,1187,24.5,29077.67,2022,11,2022Q4
+2022-12-01,Ovocleanse,Fertilidad femenina,1172,24.5,28724.2,2022,12,2022Q4
+2023-01-01,Ovocleanse,Fertilidad femenina,1116,24.5,27354.0,2023,1,2023Q1
+2023-02-01,Ovocleanse,Fertilidad femenina,1395,24.5,34179.79,2023,2,2023Q1
+2023-03-01,Ovocleanse,Fertilidad femenina,1618,24.5,39638.55,2023,3,2023Q1
+2023-04-01,Ovocleanse,Fertilidad femenina,1877,24.5,45984.16,2023,4,2023Q2
+2023-05-01,Ovocleanse,Fertilidad femenina,1585,24.5,38830.44,2023,5,2023Q2
+2023-06-01,Ovocleanse,Fertilidad femenina,1288,24.5,31543.78,2023,6,2023Q2
+2023-07-01,Ovocleanse,Fertilidad femenina,1176,24.5,28811.28,2023,7,2023Q3
+2023-08-01,Ovocleanse,Fertilidad femenina,1095,24.5,26821.96,2023,8,2023Q3
+2023-09-01,Ovocleanse,Fertilidad femenina,1463,24.5,35839.41,2023,9,2023Q3
+2023-10-01,Ovocleanse,Fertilidad femenina,1784,24.5,43718.74,2023,10,2023Q4
+2023-11-01,Ovocleanse,Fertilidad femenina,1561,24.5,38249.66,2023,11,2023Q4
+2023-12-01,Ovocleanse,Fertilidad femenina,1306,24.5,31986.6,2023,12,2023Q4
+2024-01-01,Ovocleanse,Fertilidad femenina,1257,24.5,30805.53,2024,1,2024Q1
+2024-02-01,Ovocleanse,Fertilidad femenina,1538,24.5,37682.5,2024,2,2024Q1
+2024-03-01,Ovocleanse,Fertilidad femenina,1931,24.5,47299.2,2024,3,2024Q1
+2024-04-01,Ovocleanse,Fertilidad femenina,2070,24.5,50719.05,2024,4,2024Q2
+2024-05-01,Ovocleanse,Fertilidad femenina,2115,24.5,51809.89,2024,5,2024Q2
+2024-06-01,Ovocleanse,Fertilidad femenina,1558,24.5,38172.85,2024,6,2024Q2
+2024-07-01,Ovocleanse,Fertilidad femenina,1494,24.5,36613.98,2024,7,2024Q3
+2024-08-01,Ovocleanse,Fertilidad femenina,1438,24.5,35229.03,2024,8,2024Q3
+2024-09-01,Ovocleanse,Fertilidad femenina,1627,24.5,39865.16,2024,9,2024Q3
+2024-10-01,Ovocleanse,Fertilidad femenina,1894,24.5,46414.1,2024,10,2024Q4
+2024-11-01,Ovocleanse,Fertilidad femenina,1773,24.5,43435.48,2024,11,2024Q4
+2024-12-01,Ovocleanse,Fertilidad femenina,1472,24.5,36065.35,2024,12,2024Q4

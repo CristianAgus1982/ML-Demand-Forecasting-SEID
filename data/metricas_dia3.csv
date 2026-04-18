@@ -1,0 +1,4 @@
+Modelo,MAPE %,RMSE uds,Bias uds,Mejora vs Naive
+Naive baseline,27.5,1524,-1478,— baseline —
+Prophet,7.1,491,86,-20.4 pp
+XGBoost,13.1,773,-477,-14.4 pp
